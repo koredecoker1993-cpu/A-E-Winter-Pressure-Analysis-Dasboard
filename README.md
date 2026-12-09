@@ -2,7 +2,7 @@
 
 ---
 
-A&amp;E winter performance analysis synthetic NHS-style data using Excel Power Query, PivotTables and Power BI
+# A&E Winter Pressure Analysis (Interactive Dashboard using Excel & Power BI)
 
 ## KEY METRICS SUMMARY
 
