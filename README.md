@@ -43,4 +43,4 @@ The goal of this project is to diagnose a collapse in A&E 4-hour performance dur
 This A&E analysis project successfully diagnosed the root cause and patient impact of a winter collapse in 4-hour performance using Excel and Power BI. The findings reveal that bed availability, not a rise in attendances, was the primary driver of the decline, disproportionately affecting admitted, older and ambulance patients who depend most on a ward bed. By quantifying the impact in 12-hour waits and bed-wait hours and identifying the most affected groups, this project demonstrates a complete analytics workflow from messy raw data through profiling, cleaning and root-cause investigation to a stakeholder-ready, interactive dashboard that supports data-driven winter planning decisions.
 
 
-![Visitor Count](https://komarev.com/ghpvc/?username=koredecoker1993&label=Profile%20Views&color=0e75b6&style=flat)
+
