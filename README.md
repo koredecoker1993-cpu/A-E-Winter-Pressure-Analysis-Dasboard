@@ -1,6 +1,4 @@
-# A-E-Winter-Pressure-Analysis-Dasboard
 
----
 # A&E Winter Pressure Analysis (Interactive Dashboard using Excel & Power BI)
 
 ## KEY METRICS SUMMARY
