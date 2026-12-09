@@ -29,3 +29,6 @@ The goal of this project is to diagnose a collapse in A&E 4-hour performance dur
 - Data Cleaning: removed 72 duplicate visits, standardised inconsistent text casing and spacing in Site and Outcome, normalised eight spelling variants of Gender into Male/Female, blanked impossible ages, and excluded 14 records where patients appeared to leave before they arrived (found with a cross-column logic check).
 - Data Transformation: created derived columns including TimeInDept_Hours, Within4Hours, Over12Hours, BedWait_Hours, ArrivalMonth, AgeBand and Season; built DAX measures in Power BI for total attendances, 4-hour performance, 12-hour waits and average bed wait.
 - Dashboard Build: designed an interactive Power BI dashboard with four KPI pages and a summary dashboard page featuring headline cards, trend, comparison and combo charts, an impact table, and slicers by Site and Age Band.
+
+## DASHBOARD
+<img width="900" alt="A&E Winter Pressure Dashboard" src="Screenshot%20%28936%29%20A%26E%20Dashboard.png" />
