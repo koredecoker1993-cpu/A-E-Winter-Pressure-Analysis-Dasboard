@@ -32,3 +32,15 @@ The goal of this project is to diagnose a collapse in A&E 4-hour performance dur
 
 ## DASHBOARD
 <img width="900" alt="A&E Winter Pressure Dashboard" src="Screenshot%20%28936%29%20A%26E%20Dashboard.png" />
+
+## PROJECT INSIGHT
+- A&E 4-hour performance collapsed in winter, falling from a steady 72–77% baseline to a low of 51.0% in December 2025, before recovering to 73.3% by March 2026. No month met the 78% NHS target.
+- Admitted patients were the group most affected, with 4-hour performance falling from 40.5% to just 12.3% in winter, while discharged patients held steady at around 87%. Patients aged 75+ and ambulance arrivals were also hit hardest.
+- Bed availability, not demand, was the main driver: attendances rose only about 20% in December and January, but the average wait for a ward bed rose from around 2 hours to a peak of 8.5 hours.
+- The winter drop caused 181 of the year's 200 twelve-hour waits and nearly double the bed-wait hours of the other eight months combined, highlighting the direct cost to patients.
+
+## FINAL CONCLUSION
+This A&E analysis project successfully diagnosed the root cause and patient impact of a winter collapse in 4-hour performance using Excel and Power BI. The findings reveal that bed availability, not a rise in attendances, was the primary driver of the decline, disproportionately affecting admitted, older and ambulance patients who depend most on a ward bed. By quantifying the impact in 12-hour waits and bed-wait hours and identifying the most affected groups, this project demonstrates a complete analytics workflow from messy raw data through profiling, cleaning and root-cause investigation to a stakeholder-ready, interactive dashboard that supports data-driven winter planning decisions.
+
+
+![Visitor Count](https://komarev.com/ghpvc/?username=koredecoker1993&label=Profile%20Views&color=0e75b6&style=flat)
