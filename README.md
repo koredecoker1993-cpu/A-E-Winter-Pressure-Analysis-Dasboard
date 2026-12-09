@@ -23,3 +23,9 @@ The goal of this project is to diagnose a collapse in A&E 4-hour performance dur
 - Which patients and sites were most affected during the winter drop?
 - Why did performance collapse: more patients arriving, or patients waiting longer for ward beds?
 - What was the impact of the winter drop on patients, in long waits and bed-wait hours
+
+## PROCESS
+- Data Preparation: imported 6,152 raw A&E attendance records containing arrival and departure times, site, age, gender, triage category, outcome and admitting specialty, and profiled all 14 columns on the full data set to find problems before changing anything.
+- Data Cleaning: removed 72 duplicate visits, standardised inconsistent text casing and spacing in Site and Outcome, normalised eight spelling variants of Gender into Male/Female, blanked impossible ages, and excluded 14 records where patients appeared to leave before they arrived (found with a cross-column logic check).
+- Data Transformation: created derived columns including TimeInDept_Hours, Within4Hours, Over12Hours, BedWait_Hours, ArrivalMonth, AgeBand and Season; built DAX measures in Power BI for total attendances, 4-hour performance, 12-hour waits and average bed wait.
+- Dashboard Build: designed an interactive Power BI dashboard with four KPI pages and a summary dashboard page featuring headline cards, trend, comparison and combo charts, an impact table, and slicers by Site and Age Band.
